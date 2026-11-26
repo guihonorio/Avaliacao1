@@ -2,15 +2,13 @@
 
 # Ignorar todos os componentes
 /src/components/*
-
-# Manter somente os exercícios 2A e 2B
 !/src/components/2A.tsx
 !/src/components/2B.tsx
 
 # Ignorar exemplos
 /src/exemplos/
 /src/app/exemplos/
-
+/src/app/exemplos.tsx
 
 # dependencies
 node_modules/
